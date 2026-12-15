@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-14T16:18:04+00:00",
+  "generated_at": "2026-12-15T06:04:10+00:00",
   "city": "郑州",
   "timezone": "Asia/Shanghai",
   "offers": [],
@@ -14,7 +14,7 @@
       "configured_status": "unstable",
       "status": "ok",
       "count": 0,
-      "checked_at": "2026-12-14T16:18:04+00:00",
+      "checked_at": "2026-12-15T06:04:10+00:00",
       "url": "https://www.bing.com/news/search?q=%E9%83%91%E5%B7%9E%20%E5%A5%B6%E8%8C%B6%20%E4%BC%98%E6%83%A0%20%E6%B4%BB%E5%8A%A8&format=rss",
       "adapter": "rss_atom",
       "fetched_url": "https://www.bing.com/news/search?q=%E9%83%91%E5%B7%9E%20%E5%A5%B6%E8%8C%B6%20%E4%BC%98%E6%83%A0%20%E6%B4%BB%E5%8A%A8&format=rss",
@@ -27,11 +27,13 @@
       "channel_type": "rss",
       "access_method": "rss_reader",
       "configured_status": "unstable",
-      "status": "error",
+      "status": "ok",
       "count": 0,
-      "checked_at": "2026-12-14T16:18:04+00:00",
+      "checked_at": "2026-12-15T06:04:10+00:00",
       "url": "https://www.bing.com/news/search?q=%E9%83%91%E5%B7%9E%20%E5%A5%B6%E8%8C%B6%20%E5%85%8D%E5%8D%95%20%E4%B9%B0%E4%B8%80%E9%80%81%E4%B8%80&format=rss",
-      "error": "Endpoint returned HTML/non-XML instead of RSS/Atom"
+      "adapter": "rss_atom",
+      "fetched_url": "https://www.bing.com/news/search?q=%E9%83%91%E5%B7%9E%20%E5%A5%B6%E8%8C%B6%20%E5%85%8D%E5%8D%95%20%E4%B9%B0%E4%B8%80%E9%80%81%E4%B8%80&format=rss",
+      "diagnostic": "已检查公开内容；所有结果仍需人工核验"
     },
     {
       "id": "rss-zz-groupbuy",
@@ -42,7 +44,7 @@
       "configured_status": "unstable",
       "status": "error",
       "count": 0,
-      "checked_at": "2026-12-14T16:18:04+00:00",
+      "checked_at": "2026-12-15T06:04:10+00:00",
       "url": "https://www.bing.com/news/search?q=%E9%83%91%E5%B7%9E%20%E5%A5%B6%E8%8C%B6%20%E5%9B%A2%E8%B4%AD%20%E6%BB%A1%E5%87%8F%20%E4%BC%98%E6%83%A0%E5%88%B8&format=rss",
       "error": "Feed contains no items"
     },
@@ -55,7 +57,7 @@
       "configured_status": "unstable",
       "status": "ok",
       "count": 0,
-      "checked_at": "2026-12-14T16:18:04+00:00",
+      "checked_at": "2026-12-15T06:04:10+00:00",
       "url": "https://www.bing.com/news/search?q=%E9%83%91%E5%B7%9E%20%E5%A4%96%E5%8D%96%20%E7%BA%A2%E5%8C%85%20%E8%A1%A5%E8%B4%B4%20%E5%A5%B6%E8%8C%B6&format=rss",
       "adapter": "rss_atom",
       "fetched_url": "https://www.bing.com/news/search?q=%E9%83%91%E5%B7%9E%20%E5%A4%96%E5%8D%96%20%E7%BA%A2%E5%8C%85%20%E8%A1%A5%E8%B4%B4%20%E5%A5%B6%E8%8C%B6&format=rss",
@@ -70,7 +72,7 @@
       "configured_status": "unstable",
       "status": "error",
       "count": 0,
-      "checked_at": "2026-12-14T16:18:04+00:00",
+      "checked_at": "2026-12-15T06:04:10+00:00",
       "url": "https://www.bing.com/news/search?q=%E7%BE%8E%E5%9B%A2%20%E6%B7%98%E5%AE%9D%E9%97%AA%E8%B4%AD%20%E4%BA%AC%E4%B8%9C%E5%A4%96%E5%8D%96%20%E7%BA%A2%E5%8C%85%20%E8%A1%A5%E8%B4%B4&format=rss",
       "error": "Feed contains no items"
     },
@@ -83,7 +85,7 @@
       "configured_status": "unstable",
       "status": "error",
       "count": 0,
-      "checked_at": "2026-12-14T16:18:04+00:00",
+      "checked_at": "2026-12-15T06:04:10+00:00",
       "url": "https://www.bing.com/news/search?q=%E9%9C%B8%E7%8E%8B%E8%8C%B6%E5%A7%AC%20%E5%8F%A4%E8%8C%97%20%E8%8C%B6%E7%99%BE%E9%81%93%20%E8%9C%9C%E9%9B%AA%E5%86%B0%E5%9F%8E%20%E5%96%9C%E8%8C%B6%20%E4%BF%83%E9%94%80&format=rss",
       "error": "Feed contains no items"
     },
@@ -96,7 +98,7 @@
       "configured_status": "unstable",
       "status": "ok",
       "count": 0,
-      "checked_at": "2026-12-14T16:18:04+00:00",
+      "checked_at": "2026-12-15T06:04:10+00:00",
       "url": "https://www.bing.com/news/search?q=%E9%83%91%E5%B7%9E%E6%9C%AC%E5%9C%B0%E5%AE%9D%20%E5%A5%B6%E8%8C%B6%20%E5%85%8D%E5%8D%95%20%E6%B4%BB%E5%8A%A8%E6%B1%87%E6%80%BB&format=rss",
       "adapter": "rss_atom",
       "fetched_url": "https://www.bing.com/news/search?q=%E9%83%91%E5%B7%9E%E6%9C%AC%E5%9C%B0%E5%AE%9D%20%E5%A5%B6%E8%8C%B6%20%E5%85%8D%E5%8D%95%20%E6%B4%BB%E5%8A%A8%E6%B1%87%E6%80%BB&format=rss",
@@ -111,7 +113,7 @@
       "configured_status": "unstable",
       "status": "ok",
       "count": 0,
-      "checked_at": "2026-12-14T16:18:04+00:00",
+      "checked_at": "2026-12-15T06:04:10+00:00",
       "url": "https://www.bing.com/news/search?q=%E9%9C%B8%E7%8E%8B%E8%8C%B6%E5%A7%AC%200.01%E5%85%83%20%E5%85%91%E6%8D%A2%E5%88%B8%20%E6%B4%BB%E5%8A%A8&format=rss",
       "adapter": "rss_atom",
       "fetched_url": "https://www.bing.com/news/search?q=%E9%9C%B8%E7%8E%8B%E8%8C%B6%E5%A7%AC%200.01%E5%85%83%20%E5%85%91%E6%8D%A2%E5%88%B8%20%E6%B4%BB%E5%8A%A8&format=rss",
@@ -126,7 +128,7 @@
       "configured_status": "unstable",
       "status": "ok",
       "count": 0,
-      "checked_at": "2026-12-14T16:18:04+00:00",
+      "checked_at": "2026-12-15T06:04:10+00:00",
       "url": "https://www.bing.com/news/search?q=%E5%8F%A4%E8%8C%97%20%E6%98%9F%E6%9C%9F%E4%B8%89%20%E5%85%8D%E5%8D%95%E5%88%B8%20%E5%8F%A3%E4%BB%A4&format=rss",
       "adapter": "rss_atom",
       "fetched_url": "https://www.bing.com/news/search?q=%E5%8F%A4%E8%8C%97%20%E6%98%9F%E6%9C%9F%E4%B8%89%20%E5%85%8D%E5%8D%95%E5%88%B8%20%E5%8F%A3%E4%BB%A4&format=rss",
@@ -139,11 +141,13 @@
       "channel_type": "rss",
       "access_method": "rss_reader",
       "configured_status": "unstable",
-      "status": "error",
+      "status": "ok",
       "count": 0,
-      "checked_at": "2026-12-14T16:18:04+00:00",
+      "checked_at": "2026-12-15T06:04:10+00:00",
       "url": "https://www.bing.com/news/search?q=%E8%8C%B6%E7%99%BE%E9%81%93%20%E4%B9%B0%E4%B8%80%E9%80%81%E4%B8%80%20%E5%88%AE%E5%88%AE%E4%B9%90%20%E5%88%B8&format=rss",
-      "error": "Endpoint returned HTML/non-XML instead of RSS/Atom"
+      "adapter": "rss_atom",
+      "fetched_url": "https://www.bing.com/news/search?q=%E8%8C%B6%E7%99%BE%E9%81%93%20%E4%B9%B0%E4%B8%80%E9%80%81%E4%B8%80%20%E5%88%AE%E5%88%AE%E4%B9%90%20%E5%88%B8&format=rss",
+      "diagnostic": "已检查公开内容；所有结果仍需人工核验"
     },
     {
       "id": "rss-mixue",
@@ -154,7 +158,7 @@
       "configured_status": "unstable",
       "status": "ok",
       "count": 0,
-      "checked_at": "2026-12-14T16:18:04+00:00",
+      "checked_at": "2026-12-15T06:04:10+00:00",
       "url": "https://www.bing.com/news/search?q=%E8%9C%9C%E9%9B%AA%E5%86%B0%E5%9F%8E%20%E5%AF%B9%E5%8F%A3%E4%BB%A4%20%E5%85%8D%E5%8D%95%20%E9%9B%86%E5%8D%A1&format=rss",
       "adapter": "rss_atom",
       "fetched_url": "https://www.bing.com/news/search?q=%E8%9C%9C%E9%9B%AA%E5%86%B0%E5%9F%8E%20%E5%AF%B9%E5%8F%A3%E4%BB%A4%20%E5%85%8D%E5%8D%95%20%E9%9B%86%E5%8D%A1&format=rss",
@@ -169,9 +173,9 @@
       "configured_status": "unstable",
       "status": "error",
       "count": 0,
-      "checked_at": "2026-12-14T16:18:04+00:00",
+      "checked_at": "2026-12-15T06:04:10+00:00",
       "url": "https://www.bing.com/news/search?q=%E5%96%9C%E8%8C%B6%20%E4%B9%B0%E4%B8%80%E9%80%81%E4%B8%80%20%E4%BC%98%E6%83%A0%E5%88%B8%20%E5%96%9C%E8%8C%B6GO&format=rss",
-      "error": "Endpoint returned HTML/non-XML instead of RSS/Atom"
+      "error": "Feed contains no items"
     },
     {
       "id": "rss-web-coupon",
@@ -182,7 +186,7 @@
       "configured_status": "degraded",
       "status": "ok",
       "count": 0,
-      "checked_at": "2026-12-14T16:18:04+00:00",
+      "checked_at": "2026-12-15T06:04:10+00:00",
       "url": "https://www.bing.com/search?q=%E9%83%91%E5%B7%9E%20%E5%A5%B6%E8%8C%B6%20%E4%BC%98%E6%83%A0%E5%88%B8%20%E7%BA%A2%E5%8C%85%20%E6%BB%A1%E5%87%8F&format=rss",
       "adapter": "rss_atom",
       "fetched_url": "https://www.bing.com/search?q=%E9%83%91%E5%B7%9E%20%E5%A5%B6%E8%8C%B6%20%E4%BC%98%E6%83%A0%E5%88%B8%20%E7%BA%A2%E5%8C%85%20%E6%BB%A1%E5%87%8F&format=rss",
@@ -197,7 +201,7 @@
       "configured_status": "degraded",
       "status": "ok",
       "count": 0,
-      "checked_at": "2026-12-14T16:18:04+00:00",
+      "checked_at": "2026-12-15T06:04:10+00:00",
       "url": "https://www.bing.com/search?q=%E9%83%91%E5%B7%9E%20%E5%A5%B6%E8%8C%B6%20%E9%99%90%E6%97%B6%E4%BC%98%E6%83%A0%20%E5%9B%A2%E8%B4%AD%20%E7%89%B9%E6%83%A0&format=rss",
       "adapter": "rss_atom",
       "fetched_url": "https://www.bing.com/search?q=%E9%83%91%E5%B7%9E%20%E5%A5%B6%E8%8C%B6%20%E9%99%90%E6%97%B6%E4%BC%98%E6%83%A0%20%E5%9B%A2%E8%B4%AD%20%E7%89%B9%E6%83%A0&format=rss",
@@ -212,7 +216,7 @@
       "configured_status": "unstable",
       "status": "ok",
       "count": 0,
-      "checked_at": "2026-12-14T16:18:04+00:00",
+      "checked_at": "2026-12-15T06:04:10+00:00",
       "url": "https://news.google.com/rss/search?q=%E9%83%91%E5%B7%9E%20%E5%A5%B6%E8%8C%B6%20%E4%BC%98%E6%83%A0&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
       "adapter": "rss_atom",
       "fetched_url": "https://news.google.com/rss/search?q=%E9%83%91%E5%B7%9E%20%E5%A5%B6%E8%8C%B6%20%E4%BC%98%E6%83%A0&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
@@ -227,7 +231,7 @@
       "configured_status": "ok",
       "status": "ok",
       "count": 0,
-      "checked_at": "2026-12-14T16:18:04+00:00",
+      "checked_at": "2026-12-15T06:04:10+00:00",
       "url": "https://www.chagee.com/",
       "adapter": "public_html",
       "fetched_url": "https://www.chagee.com/zh-cn",
@@ -242,7 +246,7 @@
       "configured_status": "in_app_only",
       "status": "skipped_in_app",
       "count": 0,
-      "checked_at": "2026-12-14T16:18:04+00:00",
+      "checked_at": "2026-12-15T06:04:10+00:00",
       "reason": "仅限 App、微信、小程序、社群或线下入口，需人工核验",
       "manual_review": true
     },
@@ -255,7 +259,7 @@
       "configured_status": "ok",
       "status": "skipped_policy",
       "count": 0,
-      "checked_at": "2026-12-14T16:18:04+00:00",
+      "checked_at": "2026-12-15T06:04:10+00:00",
       "url": "https://weixin.sogou.com/weixin?type=1&query=%E9%9C%B8%E7%8E%8B%E8%8C%B6%E5%A7%AC",
       "reason": "登录、验证码或反自动化风险较高，按合规策略跳过并人工核验",
       "manual_review": true
@@ -269,7 +273,7 @@
       "configured_status": "in_app_only",
       "status": "skipped_in_app",
       "count": 0,
-      "checked_at": "2026-12-14T16:18:04+00:00",
+      "checked_at": "2026-12-15T06:04:10+00:00",
       "reason": "仅限 App、微信、小程序、社群或线下入口，需人工核验",
       "manual_review": true
     },
@@ -282,7 +286,7 @@
       "configured_status": "ok",
       "status": "ok",
       "count": 0,
-      "checked_at": "2026-12-14T16:18:04+00:00",
+      "checked_at": "2026-12-15T06:04:10+00:00",
       "url": "https://www.gumingnc.com/",
       "adapter": "public_html",
       "fetched_url": "https://www.gumingnc.com/",
@@ -297,7 +301,7 @@
       "configured_status": "in_app_only",
       "status": "skipped_in_app",
       "count": 0,
-      "checked_at": "2026-12-14T16:18:04+00:00",
+      "checked_at": "2026-12-15T06:04:10+00:00",
       "reason": "仅限 App、微信、小程序、社群或线下入口，需人工核验",
       "manual_review": true
     },
@@ -310,7 +314,7 @@
       "configured_status": "ok",
       "status": "skipped_policy",
       "count": 0,
-      "checked_at": "2026-12-14T16:18:04+00:00",
+      "checked_at": "2026-12-15T06:04:10+00:00",
       "url": "https://weixin.sogou.com/weixin?type=1&query=%E5%8F%A4%E8%8C%97",
       "reason": "登录、验证码或反自动化风险较高，按合规策略跳过并人工核验",
       "manual_review": true
@@ -324,7 +328,7 @@
       "configured_status": "in_app_only",
       "status": "skipped_in_app",
       "count": 0,
-      "checked_at": "2026-12-14T16:18:04+00:00",
+      "checked_at": "2026-12-15T06:04:10+00:00",
       "reason": "仅限 App、微信、小程序、社群或线下入口，需人工核验",
       "manual_review": true
     },
@@ -337,7 +341,7 @@
       "configured_status": "ok",
       "status": "error",
       "count": 0,
-      "checked_at": "2026-12-14T16:18:04+00:00",
+      "checked_at": "2026-12-15T06:04:10+00:00",
       "url": "https://www.chabaidao.com/",
       "error": "<urlopen error timed out>"
     },
@@ -350,7 +354,7 @@
       "configured_status": "in_app_only",
       "status": "skipped_in_app",
       "count": 0,
-      "checked_at": "2026-12-14T16:18:04+00:00",
+      "checked_at": "2026-12-15T06:04:10+00:00",
       "reason": "仅限 App、微信、小程序、社群或线下入口，需人工核验",
       "manual_review": true
     },
@@ -363,7 +367,7 @@
       "configured_status": "ok",
       "status": "skipped_policy",
       "count": 0,
-      "checked_at": "2026-12-14T16:18:04+00:00",
+      "checked_at": "2026-12-15T06:04:10+00:00",
       "url": "https://weixin.sogou.com/weixin?type=1&query=%E8%8C%B6%E7%99%BE%E9%81%93",
       "reason": "登录、验证码或反自动化风险较高，按合规策略跳过并人工核验",
       "manual_review": true
@@ -377,7 +381,7 @@
       "configured_status": "in_app_only",
       "status": "skipped_in_app",
       "count": 0,
-      "checked_at": "2026-12-14T16:18:04+00:00",
+      "checked_at": "2026-12-15T06:04:10+00:00",
       "reason": "仅限 App、微信、小程序、社群或线下入口，需人工核验",
       "manual_review": true
     },
@@ -388,11 +392,13 @@
       "channel_type": "web",
       "access_method": "browser",
       "configured_status": "ok",
-      "status": "error",
+      "status": "ok",
       "count": 0,
-      "checked_at": "2026-12-14T16:18:04+00:00",
+      "checked_at": "2026-12-15T06:04:10+00:00",
       "url": "https://www.mxbc.com/",
-      "error": "<urlopen error timed out>"
+      "adapter": "public_html",
+      "fetched_url": "https://www.mxbc.com/",
+      "diagnostic": "已检查公开内容；所有结果仍需人工核验"
     },
     {
       "id": "brand-mixue-wxapp",
@@ -403,7 +409,7 @@
       "configured_status": "in_app_only",
       "status": "skipped_in_app",
       "count": 0,
-      "checked_at": "2026-12-14T16:18:04+00:00",
+      "checked_at": "2026-12-15T06:04:10+00:00",
       "reason": "仅限 App、微信、小程序、社群或线下入口，需人工核验",
       "manual_review": true
     },
@@ -416,7 +422,7 @@
       "configured_status": "ok",
       "status": "skipped_policy",
       "count": 0,
-      "checked_at": "2026-12-14T16:18:04+00:00",
+      "checked_at": "2026-12-15T06:04:10+00:00",
       "url": "https://weixin.sogou.com/weixin?type=1&query=%E8%9C%9C%E9%9B%AA%E5%86%B0%E5%9F%8E",
       "reason": "登录、验证码或反自动化风险较高，按合规策略跳过并人工核验",
       "manual_review": true
@@ -430,7 +436,7 @@
       "configured_status": "in_app_only",
       "status": "skipped_in_app",
       "count": 0,
-      "checked_at": "2026-12-14T16:18:04+00:00",
+      "checked_at": "2026-12-15T06:04:10+00:00",
       "reason": "仅限 App、微信、小程序、社群或线下入口，需人工核验",
       "manual_review": true
     },
@@ -443,7 +449,7 @@
       "configured_status": "ok",
       "status": "ok",
       "count": 0,
-      "checked_at": "2026-12-14T16:18:04+00:00",
+      "checked_at": "2026-12-15T06:04:10+00:00",
       "url": "https://heycha.com/",
       "adapter": "public_html",
       "fetched_url": "https://heycha.com/",
@@ -458,7 +464,7 @@
       "configured_status": "in_app_only",
       "status": "skipped_in_app",
       "count": 0,
-      "checked_at": "2026-12-14T16:18:04+00:00",
+      "checked_at": "2026-12-15T06:04:10+00:00",
       "reason": "仅限 App、微信、小程序、社群或线下入口，需人工核验",
       "manual_review": true
     },
@@ -471,7 +477,7 @@
       "configured_status": "ok",
       "status": "skipped_policy",
       "count": 0,
-      "checked_at": "2026-12-14T16:18:04+00:00",
+      "checked_at": "2026-12-15T06:04:10+00:00",
       "url": "https://weixin.sogou.com/weixin?type=1&query=%E5%96%9C%E8%8C%B6",
       "reason": "登录、验证码或反自动化风险较高，按合规策略跳过并人工核验",
       "manual_review": true
@@ -485,7 +491,7 @@
       "configured_status": "in_app_only",
       "status": "skipped_in_app",
       "count": 0,
-      "checked_at": "2026-12-14T16:18:04+00:00",
+      "checked_at": "2026-12-15T06:04:10+00:00",
       "reason": "仅限 App、微信、小程序、社群或线下入口，需人工核验",
       "manual_review": true
     },
@@ -498,7 +504,7 @@
       "configured_status": "in_app_only",
       "status": "skipped_in_app",
       "count": 0,
-      "checked_at": "2026-12-14T16:18:04+00:00",
+      "checked_at": "2026-12-15T06:04:10+00:00",
       "reason": "仅限 App、微信、小程序、社群或线下入口，需人工核验",
       "manual_review": true
     },
@@ -511,7 +517,7 @@
       "configured_status": "in_app_only",
       "status": "skipped_in_app",
       "count": 0,
-      "checked_at": "2026-12-14T16:18:04+00:00",
+      "checked_at": "2026-12-15T06:04:10+00:00",
       "reason": "仅限 App、微信、小程序、社群或线下入口，需人工核验",
       "manual_review": true
     },
@@ -524,7 +530,7 @@
       "configured_status": "in_app_only",
       "status": "skipped_in_app",
       "count": 0,
-      "checked_at": "2026-12-14T16:18:04+00:00",
+      "checked_at": "2026-12-15T06:04:10+00:00",
       "reason": "仅限 App、微信、小程序、社群或线下入口，需人工核验",
       "manual_review": true
     },
@@ -537,7 +543,7 @@
       "configured_status": "in_app_only",
       "status": "skipped_in_app",
       "count": 0,
-      "checked_at": "2026-12-14T16:18:04+00:00",
+      "checked_at": "2026-12-15T06:04:10+00:00",
       "reason": "仅限 App、微信、小程序、社群或线下入口，需人工核验",
       "manual_review": true
     },
@@ -550,7 +556,7 @@
       "configured_status": "in_app_only",
       "status": "skipped_in_app",
       "count": 0,
-      "checked_at": "2026-12-14T16:18:04+00:00",
+      "checked_at": "2026-12-15T06:04:10+00:00",
       "reason": "仅限 App、微信、小程序、社群或线下入口，需人工核验",
       "manual_review": true
     },
@@ -563,7 +569,7 @@
       "configured_status": "in_app_only",
       "status": "skipped_in_app",
       "count": 0,
-      "checked_at": "2026-12-14T16:18:04+00:00",
+      "checked_at": "2026-12-15T06:04:10+00:00",
       "reason": "仅限 App、微信、小程序、社群或线下入口，需人工核验",
       "manual_review": true
     },
@@ -576,7 +582,7 @@
       "configured_status": "in_app_only",
       "status": "skipped_in_app",
       "count": 0,
-      "checked_at": "2026-12-14T16:18:04+00:00",
+      "checked_at": "2026-12-15T06:04:10+00:00",
       "reason": "仅限 App、微信、小程序、社群或线下入口，需人工核验",
       "manual_review": true
     },
@@ -589,7 +595,7 @@
       "configured_status": "in_app_only",
       "status": "skipped_in_app",
       "count": 0,
-      "checked_at": "2026-12-14T16:18:04+00:00",
+      "checked_at": "2026-12-15T06:04:10+00:00",
       "reason": "仅限 App、微信、小程序、社群或线下入口，需人工核验",
       "manual_review": true
     },
@@ -602,7 +608,7 @@
       "configured_status": "in_app_only",
       "status": "skipped_in_app",
       "count": 0,
-      "checked_at": "2026-12-14T16:18:04+00:00",
+      "checked_at": "2026-12-15T06:04:10+00:00",
       "reason": "仅限 App、微信、小程序、社群或线下入口，需人工核验",
       "manual_review": true
     },
@@ -615,7 +621,7 @@
       "configured_status": "in_app_only",
       "status": "skipped_in_app",
       "count": 0,
-      "checked_at": "2026-12-14T16:18:04+00:00",
+      "checked_at": "2026-12-15T06:04:10+00:00",
       "reason": "仅限 App、微信、小程序、社群或线下入口，需人工核验",
       "manual_review": true
     },
@@ -628,7 +634,7 @@
       "configured_status": "in_app_only",
       "status": "skipped_in_app",
       "count": 0,
-      "checked_at": "2026-12-14T16:18:04+00:00",
+      "checked_at": "2026-12-15T06:04:10+00:00",
       "reason": "仅限 App、微信、小程序、社群或线下入口，需人工核验",
       "manual_review": true
     },
@@ -641,7 +647,7 @@
       "configured_status": "in_app_only",
       "status": "skipped_in_app",
       "count": 0,
-      "checked_at": "2026-12-14T16:18:04+00:00",
+      "checked_at": "2026-12-15T06:04:10+00:00",
       "reason": "仅限 App、微信、小程序、社群或线下入口，需人工核验",
       "manual_review": true
     },
@@ -654,7 +660,7 @@
       "configured_status": "ok",
       "status": "ok",
       "count": 0,
-      "checked_at": "2026-12-14T16:18:04+00:00",
+      "checked_at": "2026-12-15T06:04:10+00:00",
       "url": "https://waimai.meituan.com/",
       "adapter": "public_html",
       "fetched_url": "https://waimai.meituan.com/",
@@ -669,7 +675,7 @@
       "configured_status": "ok",
       "status": "ok",
       "count": 0,
-      "checked_at": "2026-12-14T16:18:04+00:00",
+      "checked_at": "2026-12-15T06:04:10+00:00",
       "url": "https://www.meituan.com/",
       "adapter": "public_html",
       "fetched_url": "https://www.meituan.com/",
@@ -684,7 +690,7 @@
       "configured_status": "needs_login",
       "status": "skipped_login",
       "count": 0,
-      "checked_at": "2026-12-14T16:18:04+00:00",
+      "checked_at": "2026-12-15T06:04:10+00:00",
       "url": "https://www.dianping.com/",
       "reason": "配置标明需要登录或 Cookie，未采集",
       "manual_review": true
@@ -698,7 +704,7 @@
       "configured_status": "ok",
       "status": "ok",
       "count": 0,
-      "checked_at": "2026-12-14T16:18:04+00:00",
+      "checked_at": "2026-12-15T06:04:10+00:00",
       "url": "https://taobaoshangou.ele.me/",
       "adapter": "public_html",
       "fetched_url": "https://taobaoshangou.ele.me/",
@@ -713,7 +719,7 @@
       "configured_status": "ok",
       "status": "ok",
       "count": 0,
-      "checked_at": "2026-12-14T16:18:04+00:00",
+      "checked_at": "2026-12-15T06:04:10+00:00",
       "url": "https://www.taobao.com/",
       "adapter": "public_html",
       "fetched_url": "https://www.taobao.com/",
@@ -728,7 +734,7 @@
       "configured_status": "in_app_only",
       "status": "skipped_in_app",
       "count": 0,
-      "checked_at": "2026-12-14T16:18:04+00:00",
+      "checked_at": "2026-12-15T06:04:10+00:00",
       "reason": "仅限 App、微信、小程序、社群或线下入口，需人工核验",
       "manual_review": true
     },
@@ -741,7 +747,7 @@
       "configured_status": "ok",
       "status": "ok",
       "count": 0,
-      "checked_at": "2026-12-14T16:18:04+00:00",
+      "checked_at": "2026-12-15T06:04:10+00:00",
       "url": "https://www.jd.com/",
       "adapter": "public_html",
       "fetched_url": "https://corporate.jd.com/home",
@@ -756,7 +762,7 @@
       "configured_status": "in_app_only",
       "status": "skipped_in_app",
       "count": 0,
-      "checked_at": "2026-12-14T16:18:04+00:00",
+      "checked_at": "2026-12-15T06:04:10+00:00",
       "reason": "仅限 App、微信、小程序、社群或线下入口，需人工核验",
       "manual_review": true
     },
@@ -769,7 +775,7 @@
       "configured_status": "ok",
       "status": "skipped_policy",
       "count": 0,
-      "checked_at": "2026-12-14T16:18:04+00:00",
+      "checked_at": "2026-12-15T06:04:10+00:00",
       "url": "https://life.douyin.com/",
       "reason": "登录、验证码或反自动化风险较高，按合规策略跳过并人工核验",
       "manual_review": true
@@ -783,7 +789,7 @@
       "configured_status": "ok",
       "status": "skipped_policy",
       "count": 0,
-      "checked_at": "2026-12-14T16:18:04+00:00",
+      "checked_at": "2026-12-15T06:04:10+00:00",
       "url": "https://www.douyin.com/",
       "reason": "登录、验证码或反自动化风险较高，按合规策略跳过并人工核验",
       "manual_review": true
@@ -797,7 +803,7 @@
       "configured_status": "ok",
       "status": "ok",
       "count": 0,
-      "checked_at": "2026-12-14T16:18:04+00:00",
+      "checked_at": "2026-12-15T06:04:10+00:00",
       "url": "https://h5.waimai.meituan.com/",
       "adapter": "public_html",
       "fetched_url": "https://h5.waimai.meituan.com/",
@@ -812,7 +818,7 @@
       "configured_status": "ok",
       "status": "ok",
       "count": 0,
-      "checked_at": "2026-12-14T16:18:04+00:00",
+      "checked_at": "2026-12-15T06:04:10+00:00",
       "url": "https://www.koubei.com/",
       "adapter": "public_html",
       "fetched_url": "https://www.koubei.com/",
@@ -827,7 +833,7 @@
       "configured_status": "ok",
       "status": "ok",
       "count": 0,
-      "checked_at": "2026-12-14T16:18:04+00:00",
+      "checked_at": "2026-12-15T06:04:10+00:00",
       "url": "https://www.alipay.com/",
       "adapter": "public_html",
       "fetched_url": "https://www.alipay.com/",
@@ -842,7 +848,7 @@
       "configured_status": "ok",
       "status": "ok",
       "count": 0,
-      "checked_at": "2026-12-14T16:18:04+00:00",
+      "checked_at": "2026-12-15T06:04:10+00:00",
       "url": "https://cn.unionpay.com/upowhtml/cn/templates/index/index.html",
       "adapter": "public_html",
       "fetched_url": "https://cn.unionpay.com/upowhtml/cn/templates/index/index.html",
@@ -857,7 +863,7 @@
       "configured_status": "in_app_only",
       "status": "skipped_in_app",
       "count": 0,
-      "checked_at": "2026-12-14T16:18:04+00:00",
+      "checked_at": "2026-12-15T06:04:10+00:00",
       "reason": "仅限 App、微信、小程序、社群或线下入口，需人工核验",
       "manual_review": true
     },
@@ -870,7 +876,7 @@
       "configured_status": "ok",
       "status": "ok",
       "count": 0,
-      "checked_at": "2026-12-14T16:18:04+00:00",
+      "checked_at": "2026-12-15T06:04:10+00:00",
       "url": "https://zz.bendibao.com/youhui/",
       "adapter": "public_html",
       "fetched_url": "https://zz.bendibao.com/youhui/",
@@ -885,9 +891,9 @@
       "configured_status": "ok",
       "status": "error",
       "count": 0,
-      "checked_at": "2026-12-14T16:18:04+00:00",
+      "checked_at": "2026-12-15T06:04:10+00:00",
       "url": "https://www.bendibao.com/",
-      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+      "error": "Redirected outside allowed HTTPS URLs"
     },
     {
       "id": "plat-smzdm",
@@ -898,7 +904,7 @@
       "configured_status": "degraded",
       "status": "skipped_policy",
       "count": 0,
-      "checked_at": "2026-12-14T16:18:04+00:00",
+      "checked_at": "2026-12-15T06:04:10+00:00",
       "url": "https://www.smzdm.com/",
       "reason": "登录、验证码或反自动化风险较高，按合规策略跳过并人工核验",
       "manual_review": true
@@ -912,7 +918,7 @@
       "configured_status": "ok",
       "status": "ok",
       "count": 0,
-      "checked_at": "2026-12-14T16:18:04+00:00",
+      "checked_at": "2026-12-15T06:04:10+00:00",
       "url": "https://www.dazhe.com/",
       "adapter": "public_html",
       "fetched_url": "https://www.dazhe.com/",
@@ -927,7 +933,7 @@
       "configured_status": "ok",
       "status": "ok",
       "count": 0,
-      "checked_at": "2026-12-14T16:18:04+00:00",
+      "checked_at": "2026-12-15T06:04:10+00:00",
       "url": "https://news.qq.com/",
       "adapter": "public_html",
       "fetched_url": "https://news.qq.com/",
@@ -942,7 +948,7 @@
       "configured_status": "ok",
       "status": "ok",
       "count": 0,
-      "checked_at": "2026-12-14T16:18:04+00:00",
+      "checked_at": "2026-12-15T06:04:10+00:00",
       "url": "https://news.163.com/",
       "adapter": "public_html",
       "fetched_url": "https://news.163.com/",
@@ -957,7 +963,7 @@
       "configured_status": "ok",
       "status": "ok",
       "count": 0,
-      "checked_at": "2026-12-14T16:18:04+00:00",
+      "checked_at": "2026-12-15T06:04:10+00:00",
       "url": "https://cn.bing.com/search?q=%E9%83%91%E5%B7%9E%20%E5%A5%B6%E8%8C%B6%20%E7%BA%A2%E5%8C%85%20%E6%BB%A1%E5%87%8F%20%E9%99%90%E6%97%B6%E4%BC%98%E6%83%A0%20%E5%9B%A2%E8%B4%AD",
       "adapter": "web_search",
       "fetched_url": "https://www.bing.com/?q=%E9%83%91%E5%B7%9E%20%E5%A5%B6%E8%8C%B6%20%E7%BA%A2%E5%8C%85%20%E6%BB%A1%E5%87%8F%20%E9%99%90%E6%97%B6%E4%BC%98%E6%83%A0%20%E5%9B%A2%E8%B4%AD&mkt=zh-CN",
@@ -972,7 +978,7 @@
       "configured_status": "ok",
       "status": "ok",
       "count": 0,
-      "checked_at": "2026-12-14T16:18:04+00:00",
+      "checked_at": "2026-12-15T06:04:10+00:00",
       "url": "https://cn.bing.com/search?q=site%3Anew.qq.com%20%E9%83%91%E5%B7%9E%20%E5%A5%B6%E8%8C%B6%20%E5%85%8D%E5%8D%95%20%E6%B4%BB%E5%8A%A8%E6%B1%87%E6%80%BB",
       "adapter": "web_search",
       "fetched_url": "https://www.bing.com/?q=site%3Anew.qq.com%20%E9%83%91%E5%B7%9E%20%E5%A5%B6%E8%8C%B6%20%E5%85%8D%E5%8D%95%20%E6%B4%BB%E5%8A%A8%E6%B1%87%E6%80%BB&mkt=zh-CN",
@@ -987,7 +993,7 @@
       "configured_status": "ok",
       "status": "ok",
       "count": 0,
-      "checked_at": "2026-12-14T16:18:04+00:00",
+      "checked_at": "2026-12-15T06:04:10+00:00",
       "url": "https://cn.bing.com/search?q=site%3Amp.weixin.qq.com%20%E9%83%91%E5%B7%9E%20%E5%A5%B6%E8%8C%B6%20%E4%BC%98%E6%83%A0%20%E5%85%A5%E5%8F%A3",
       "adapter": "web_search",
       "fetched_url": "https://www.bing.com/?q=site%3Amp.weixin.qq.com%20%E9%83%91%E5%B7%9E%20%E5%A5%B6%E8%8C%B6%20%E4%BC%98%E6%83%A0%20%E5%85%A5%E5%8F%A3&mkt=zh-CN",
@@ -1002,7 +1008,7 @@
       "configured_status": "ok",
       "status": "ok",
       "count": 0,
-      "checked_at": "2026-12-14T16:18:04+00:00",
+      "checked_at": "2026-12-15T06:04:10+00:00",
       "url": "https://cn.bing.com/search?q=site%3Azz.bendibao.com%20%E5%A5%B6%E8%8C%B6%20%E4%BC%98%E6%83%A0%20%E5%85%8D%E5%8D%95",
       "adapter": "web_search",
       "fetched_url": "https://www.bing.com/?q=site%3Azz.bendibao.com%20%E5%A5%B6%E8%8C%B6%20%E4%BC%98%E6%83%A0%20%E5%85%8D%E5%8D%95&mkt=zh-CN",
@@ -1015,11 +1021,12 @@
       "channel_type": "search_template",
       "access_method": "browser",
       "configured_status": "ok",
-      "status": "error",
+      "status": "blocked",
       "count": 0,
-      "checked_at": "2026-12-14T16:18:04+00:00",
+      "checked_at": "2026-12-15T06:04:10+00:00",
       "url": "https://www.baidu.com/s?wd=%E9%83%91%E5%B7%9E%20%E5%A5%B6%E8%8C%B6%20%E4%BC%98%E6%83%A0%E5%88%B8%20%E5%9B%A2%E8%B4%AD",
-      "error": "Response exceeds 1 MB safety limit"
+      "error": "CAPTCHA/verification page detected",
+      "manual_review": true
     },
     {
       "id": "web-baidu-news",
@@ -1028,13 +1035,12 @@
       "channel_type": "search_template",
       "access_method": "browser",
       "configured_status": "ok",
-      "status": "ok",
+      "status": "blocked",
       "count": 0,
-      "checked_at": "2026-12-14T16:18:04+00:00",
+      "checked_at": "2026-12-15T06:04:10+00:00",
       "url": "https://www.baidu.com/s?tn=news&word=%E9%83%91%E5%B7%9E%20%E5%A5%B6%E8%8C%B6%20%E5%85%8D%E5%8D%95%20%E4%BC%98%E6%83%A0",
-      "adapter": "public_html",
-      "fetched_url": "https://www.baidu.com/s?tn=news&word=%E9%83%91%E5%B7%9E%20%E5%A5%B6%E8%8C%B6%20%E5%85%8D%E5%8D%95%20%E4%BC%98%E6%83%A0",
-      "diagnostic": "已检查公开内容；所有结果仍需人工核验"
+      "error": "CAPTCHA/verification page detected",
+      "manual_review": true
     },
     {
       "id": "web-sogou-weixin-article",
@@ -1045,7 +1051,7 @@
       "configured_status": "ok",
       "status": "skipped_policy",
       "count": 0,
-      "checked_at": "2026-12-14T16:18:04+00:00",
+      "checked_at": "2026-12-15T06:04:10+00:00",
       "url": "https://weixin.sogou.com/weixin?type=2&query=%E9%83%91%E5%B7%9E%20%E5%A5%B6%E8%8C%B6%20%E4%BC%98%E6%83%A0",
       "reason": "登录、验证码或反自动化风险较高，按合规策略跳过并人工核验",
       "manual_review": true
@@ -1059,7 +1065,7 @@
       "configured_status": "ok",
       "status": "skipped_policy",
       "count": 0,
-      "checked_at": "2026-12-14T16:18:04+00:00",
+      "checked_at": "2026-12-15T06:04:10+00:00",
       "url": "https://weixin.sogou.com/weixin?type=1&query=%E9%83%91%E5%B7%9E%E6%9C%AC%E5%9C%B0%E5%AE%9D",
       "reason": "登录、验证码或反自动化风险较高，按合规策略跳过并人工核验",
       "manual_review": true
@@ -1073,7 +1079,7 @@
       "configured_status": "degraded",
       "status": "skipped_policy",
       "count": 0,
-      "checked_at": "2026-12-14T16:18:04+00:00",
+      "checked_at": "2026-12-15T06:04:10+00:00",
       "url": "https://www.sogou.com/web?query=%E9%83%91%E5%B7%9E%20%E5%A5%B6%E8%8C%B6%20%E4%BC%98%E6%83%A0",
       "reason": "登录、验证码或反自动化风险较高，按合规策略跳过并人工核验",
       "manual_review": true
@@ -1087,7 +1093,7 @@
       "configured_status": "needs_login",
       "status": "skipped_login",
       "count": 0,
-      "checked_at": "2026-12-14T16:18:04+00:00",
+      "checked_at": "2026-12-15T06:04:10+00:00",
       "url": "https://www.xiaohongshu.com/search_result/?keyword=%E9%83%91%E5%B7%9E%20%E5%A5%B6%E8%8C%B6%20%E4%BC%98%E6%83%A0",
       "reason": "配置标明需要登录或 Cookie，未采集",
       "manual_review": true
@@ -1101,7 +1107,7 @@
       "configured_status": "ok",
       "status": "skipped_policy",
       "count": 0,
-      "checked_at": "2026-12-14T16:18:04+00:00",
+      "checked_at": "2026-12-15T06:04:10+00:00",
       "url": "https://www.douyin.com/search/%E9%83%91%E5%B7%9E%20%E5%A5%B6%E8%8C%B6%20%E4%BC%98%E6%83%A0",
       "reason": "登录、验证码或反自动化风险较高，按合规策略跳过并人工核验",
       "manual_review": true
@@ -1115,7 +1121,7 @@
       "configured_status": "needs_login",
       "status": "skipped_login",
       "count": 0,
-      "checked_at": "2026-12-14T16:18:04+00:00",
+      "checked_at": "2026-12-15T06:04:10+00:00",
       "url": "https://s.weibo.com/weibo?q=%E9%83%91%E5%B7%9E%20%E5%A5%B6%E8%8C%B6%20%E4%BC%98%E6%83%A0",
       "reason": "配置标明需要登录或 Cookie，未采集",
       "manual_review": true
@@ -1129,7 +1135,7 @@
       "configured_status": "ok",
       "status": "skipped_policy",
       "count": 0,
-      "checked_at": "2026-12-14T16:18:04+00:00",
+      "checked_at": "2026-12-15T06:04:10+00:00",
       "url": "https://search.bilibili.com/all?keyword=%E9%83%91%E5%B7%9E%20%E5%A5%B6%E8%8C%B6%20%E4%BC%98%E6%83%A0",
       "reason": "登录、验证码或反自动化风险较高，按合规策略跳过并人工核验",
       "manual_review": true
@@ -1143,7 +1149,7 @@
       "configured_status": "degraded",
       "status": "skipped_policy",
       "count": 0,
-      "checked_at": "2026-12-14T16:18:04+00:00",
+      "checked_at": "2026-12-15T06:04:10+00:00",
       "url": "https://www.zhihu.com/search?q=%E9%83%91%E5%B7%9E%20%E5%A5%B6%E8%8C%B6%20%E4%BC%98%E6%83%A0",
       "reason": "登录、验证码或反自动化风险较高，按合规策略跳过并人工核验",
       "manual_review": true
@@ -1157,7 +1163,7 @@
       "configured_status": "degraded",
       "status": "skipped_policy",
       "count": 0,
-      "checked_at": "2026-12-14T16:18:04+00:00",
+      "checked_at": "2026-12-15T06:04:10+00:00",
       "url": "https://search.smzdm.com/?c=home&s=%E5%A5%B6%E8%8C%B6%20%E4%BC%98%E6%83%A0%E5%88%B8",
       "reason": "登录、验证码或反自动化风险较高，按合规策略跳过并人工核验",
       "manual_review": true
@@ -1171,7 +1177,7 @@
       "configured_status": "ok",
       "status": "error",
       "count": 0,
-      "checked_at": "2026-12-14T16:18:04+00:00",
+      "checked_at": "2026-12-15T06:04:10+00:00",
       "url": "https://www.dahe.cn/",
       "error": "HTTP Error 403: Forbidden"
     },
@@ -1184,7 +1190,7 @@
       "configured_status": "ok",
       "status": "error",
       "count": 0,
-      "checked_at": "2026-12-14T16:18:04+00:00",
+      "checked_at": "2026-12-15T06:04:10+00:00",
       "url": "https://www.topnews.cn/",
       "error": "HTTP Error 403: Forbidden"
     },
@@ -1197,7 +1203,7 @@
       "configured_status": "ok",
       "status": "ok",
       "count": 0,
-      "checked_at": "2026-12-14T16:18:04+00:00",
+      "checked_at": "2026-12-15T06:04:10+00:00",
       "url": "https://www.henandaily.cn/",
       "adapter": "public_html",
       "fetched_url": "https://www.henandaily.cn/",
@@ -1212,7 +1218,7 @@
       "configured_status": "ok",
       "status": "ok",
       "count": 0,
-      "checked_at": "2026-12-14T16:18:04+00:00",
+      "checked_at": "2026-12-15T06:04:10+00:00",
       "url": "https://mp.weixin.qq.com/",
       "adapter": "public_html",
       "fetched_url": "https://mp.weixin.qq.com/",
@@ -1227,7 +1233,7 @@
       "configured_status": "ok",
       "status": "skipped_policy",
       "count": 0,
-      "checked_at": "2026-12-14T16:18:04+00:00",
+      "checked_at": "2026-12-15T06:04:10+00:00",
       "url": "https://weixin.sogou.com/weixin?type=1&query=%E9%83%91%E5%B7%9E%E6%9C%AC%E5%9C%B0%E5%AE%9D",
       "reason": "登录、验证码或反自动化风险较高，按合规策略跳过并人工核验",
       "manual_review": true
@@ -1241,7 +1247,7 @@
       "configured_status": "in_app_only",
       "status": "skipped_in_app",
       "count": 0,
-      "checked_at": "2026-12-14T16:18:04+00:00",
+      "checked_at": "2026-12-15T06:04:10+00:00",
       "reason": "仅限 App、微信、小程序、社群或线下入口，需人工核验",
       "manual_review": true
     },
@@ -1254,7 +1260,7 @@
       "configured_status": "in_app_only",
       "status": "skipped_in_app",
       "count": 0,
-      "checked_at": "2026-12-14T16:18:04+00:00",
+      "checked_at": "2026-12-15T06:04:10+00:00",
       "reason": "仅限 App、微信、小程序、社群或线下入口，需人工核验",
       "manual_review": true
     },
@@ -1267,7 +1273,7 @@
       "configured_status": "in_app_only",
       "status": "skipped_in_app",
       "count": 0,
-      "checked_at": "2026-12-14T16:18:04+00:00",
+      "checked_at": "2026-12-15T06:04:10+00:00",
       "reason": "仅限 App、微信、小程序、社群或线下入口，需人工核验",
       "manual_review": true
     },
@@ -1280,7 +1286,7 @@
       "configured_status": "in_app_only",
       "status": "skipped_in_app",
       "count": 0,
-      "checked_at": "2026-12-14T16:18:04+00:00",
+      "checked_at": "2026-12-15T06:04:10+00:00",
       "reason": "仅限 App、微信、小程序、社群或线下入口，需人工核验",
       "manual_review": true
     },
@@ -1293,7 +1299,7 @@
       "configured_status": "in_app_only",
       "status": "skipped_in_app",
       "count": 0,
-      "checked_at": "2026-12-14T16:18:04+00:00",
+      "checked_at": "2026-12-15T06:04:10+00:00",
       "reason": "仅限 App、微信、小程序、社群或线下入口，需人工核验",
       "manual_review": true
     },
@@ -1306,7 +1312,7 @@
       "configured_status": "in_app_only",
       "status": "skipped_in_app",
       "count": 0,
-      "checked_at": "2026-12-14T16:18:04+00:00",
+      "checked_at": "2026-12-15T06:04:10+00:00",
       "reason": "仅限 App、微信、小程序、社群或线下入口，需人工核验",
       "manual_review": true
     },
@@ -1319,7 +1325,7 @@
       "configured_status": "in_app_only",
       "status": "skipped_in_app",
       "count": 0,
-      "checked_at": "2026-12-14T16:18:04+00:00",
+      "checked_at": "2026-12-15T06:04:10+00:00",
       "reason": "仅限 App、微信、小程序、社群或线下入口，需人工核验",
       "manual_review": true
     },
@@ -1332,7 +1338,7 @@
       "configured_status": "in_app_only",
       "status": "skipped_in_app",
       "count": 0,
-      "checked_at": "2026-12-14T16:18:04+00:00",
+      "checked_at": "2026-12-15T06:04:10+00:00",
       "reason": "仅限 App、微信、小程序、社群或线下入口，需人工核验",
       "manual_review": true
     },
@@ -1345,7 +1351,7 @@
       "configured_status": "in_app_only",
       "status": "skipped_in_app",
       "count": 0,
-      "checked_at": "2026-12-14T16:18:04+00:00",
+      "checked_at": "2026-12-15T06:04:10+00:00",
       "reason": "仅限 App、微信、小程序、社群或线下入口，需人工核验",
       "manual_review": true
     },
@@ -1358,7 +1364,7 @@
       "configured_status": "in_app_only",
       "status": "skipped_in_app",
       "count": 0,
-      "checked_at": "2026-12-14T16:18:04+00:00",
+      "checked_at": "2026-12-15T06:04:10+00:00",
       "reason": "仅限 App、微信、小程序、社群或线下入口，需人工核验",
       "manual_review": true
     },
@@ -1371,7 +1377,7 @@
       "configured_status": "in_app_only",
       "status": "skipped_in_app",
       "count": 0,
-      "checked_at": "2026-12-14T16:18:04+00:00",
+      "checked_at": "2026-12-15T06:04:10+00:00",
       "reason": "仅限 App、微信、小程序、社群或线下入口，需人工核验",
       "manual_review": true
     },
@@ -1384,7 +1390,7 @@
       "configured_status": "needs_login",
       "status": "skipped_login",
       "count": 0,
-      "checked_at": "2026-12-14T16:18:04+00:00",
+      "checked_at": "2026-12-15T06:04:10+00:00",
       "url": "https://www.xiaohongshu.com/search_result/?keyword=%E9%83%91%E5%B7%9E%20%E5%A5%B6%E8%8C%B6%20%E7%BE%8A%E6%AF%9B",
       "reason": "配置标明需要登录或 Cookie，未采集",
       "manual_review": true
@@ -1398,7 +1404,7 @@
       "configured_status": "ok",
       "status": "skipped_policy",
       "count": 0,
-      "checked_at": "2026-12-14T16:18:04+00:00",
+      "checked_at": "2026-12-15T06:04:10+00:00",
       "url": "https://www.douyin.com/search/%E9%83%91%E5%B7%9E%20%E5%A5%B6%E8%8C%B6%20%E5%9B%A2%E8%B4%AD",
       "reason": "登录、验证码或反自动化风险较高，按合规策略跳过并人工核验",
       "manual_review": true
@@ -1412,7 +1418,7 @@
       "configured_status": "in_app_only",
       "status": "skipped_in_app",
       "count": 0,
-      "checked_at": "2026-12-14T16:18:04+00:00",
+      "checked_at": "2026-12-15T06:04:10+00:00",
       "reason": "仅限 App、微信、小程序、社群或线下入口，需人工核验",
       "manual_review": true
     },
@@ -1425,7 +1431,7 @@
       "configured_status": "ok",
       "status": "ok",
       "count": 0,
-      "checked_at": "2026-12-14T16:18:04+00:00",
+      "checked_at": "2026-12-15T06:04:10+00:00",
       "url": "https://zz.bendibao.com/youhui/",
       "adapter": "public_html",
       "fetched_url": "https://zz.bendibao.com/youhui/",
@@ -1436,16 +1442,16 @@
     "groups": {
       "rss_sources": {
         "total": 15,
-        "checked": 9,
+        "checked": 11,
         "skipped": 0,
-        "failed": 6,
+        "failed": 4,
         "leads": 0
       },
       "brand_official": {
         "total": 32,
-        "checked": 3,
+        "checked": 4,
         "skipped": 27,
-        "failed": 2,
+        "failed": 1,
         "leads": 0
       },
       "official_links": {
@@ -1457,9 +1463,9 @@
       },
       "web_search_sources": {
         "total": 19,
-        "checked": 7,
+        "checked": 6,
         "skipped": 9,
-        "failed": 3,
+        "failed": 4,
         "leads": 0
       },
       "mini_program_sources": {
@@ -1471,11 +1477,12 @@
       }
     },
     "statuses": {
-      "ok": 33,
-      "error": 12,
+      "ok": 35,
+      "error": 8,
       "skipped_in_app": 37,
       "skipped_policy": 17,
-      "skipped_login": 4
+      "skipped_login": 4,
+      "blocked": 2
     }
   },
   "verified_offer_count": 0,
